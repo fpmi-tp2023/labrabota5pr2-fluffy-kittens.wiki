@@ -1,1 +1,1 @@
-Welcome to the labrabota5pr2-fluffy-kittens wiki!
+содержит краткое описание задачи и ссылки на другие материалы и разделы

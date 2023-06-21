@@ -1,2 +1,2 @@
-Supplementary specification: Supplementary specification
-defines non-functional requirements for the system, such as reliability, usability, performance, maintainability, as well as a number of functional requirements that are common to several use cases.
+что сюда:
+Дополнительная спецификация определяет нефункциональные требования к системе, такие, как надёжность, удобство использования, производительность, сопровождаемость, а также ряд функциональных требований, являющихся общими для нескольких вариантов использования.

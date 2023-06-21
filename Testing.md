@@ -1,6 +1,6 @@
 ## Overview
 
-The project is supported by automated testing system "Google Test". Google Tests covers mainly work of login, password and data validators. 
+The project is supported by automated testing system "Google Test". Google Tests covers mainly work of login, password and data validators. Also tested authentication and work of hash function 
 
 ## Usage
 

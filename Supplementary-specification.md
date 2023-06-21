@@ -1,0 +1,2 @@
+Supplementary specification: Supplementary specification
+defines non-functional requirements for the system, such as reliability, usability, performance, maintainability, as well as a number of functional requirements that are common to several use cases.

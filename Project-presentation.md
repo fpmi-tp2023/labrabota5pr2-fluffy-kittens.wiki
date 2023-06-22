@@ -1,4 +1,1 @@
-ссылка на презентацию проекта, в которой должно
-быть отражено распределение задач в команде, требования к приложению,
-схема базы данных, как была организовано работа с репозиторием и
-проектом и др.
+Ссылка на презентацию: https://www.canva.com/design/DAFmfh9KnOU/Tr9jxA58S_WMBI-bD132RQ/edit?utm_content=DAFmfh9KnOU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton

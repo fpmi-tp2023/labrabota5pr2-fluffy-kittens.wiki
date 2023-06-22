@@ -27,6 +27,11 @@ To start your musical adventure with Music Salon, follow these simple steps:
 3. **Explore**: Use the provided controls to navigate through the catalog, listen to music samples, and find your favorites.
 4. **Enjoy**: Immerse yourself in the world of music and let the melodies transport you to new dimensions.
 
+
+## Github Pages
+
+https://fpmi-tp2023.github.io/labrabota5pr2-fluffy-kittens/
+
 ## Status and Contributions
 
 [![C++ Lint and Format Check](https://github.com/fpmi-tp2023/labrabota5pr2-fluffy-kittens/actions/workflows/cpp-lint-format.yml/badge.svg)](https://github.com/fpmi-tp2023/labrabota5pr2-fluffy-kittens/actions/workflows/cpp-lint-format.yml)

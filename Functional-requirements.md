@@ -4,7 +4,6 @@ Supported platforms:
 
 * MacOS ✔️
 * Linux ✔️
-* Windows :question: 
 
 Used libraries:
 
